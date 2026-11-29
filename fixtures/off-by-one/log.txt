@@ -1,0 +1,18 @@
+##[group]Run python -m pytest -q
+.FF                                                                      [100%]
+=================================== FAILURES ===================================
+_______________________________ test_single_item _______________________________
+tests/test_cart.py:9: in test_single_item
+    assert total_price([{"price": 5, "qty": 2}]) == 10
+E   AssertionError: assert 0 == 10
+E    +  where 0 = total_price([{'price': 5, 'qty': 2}])
+_____________________________ test_multiple_items ______________________________
+tests/test_cart.py:14: in test_multiple_items
+    assert total_price(items) == 17
+E   AssertionError: assert 13 == 17
+E    +  where 13 = total_price([{'price': 5, 'qty': 2}, {'price': 3, 'qty': 1}, {'price': 1, 'qty': 4}])
+=========================== short test summary info ============================
+FAILED tests/test_cart.py::test_single_item - AssertionError: assert 0 == 10
+FAILED tests/test_cart.py::test_multiple_items - AssertionError: assert 13 == 17
+2 failed, 1 passed in 0.01s
+##[error]Process completed with exit code 1.

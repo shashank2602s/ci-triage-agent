@@ -1,0 +1,2 @@
+# textutil
+Small text helpers.

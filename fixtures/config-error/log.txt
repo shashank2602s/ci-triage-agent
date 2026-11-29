@@ -1,0 +1,15 @@
+##[group]Run python -m pytest -q
+F                                                                        [100%]
+=================================== FAILURES ===================================
+______________________________ test_defaults_load ______________________________
+tests/test_config.py:5: in test_defaults_load
+    settings = load_settings()
+               ^^^^^^^^^^^^^^^
+app/config.py:9: in load_settings
+    return {"retries": data["retries"], "timeout": data["timeout_seconds"]}
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^
+E   KeyError: 'timeout_seconds'
+=========================== short test summary info ============================
+FAILED tests/test_config.py::test_defaults_load - KeyError: 'timeout_seconds'
+1 failed in 0.01s
+##[error]Process completed with exit code 1.

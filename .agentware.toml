@@ -1,0 +1,3 @@
+track = "developer-workflow"
+team = "superstar"
+pitch = "CI-Triage: an unattended agent that diagnoses failed builds and opens a verified draft PR, with code-enforced guardrails, a kill switch and a full audit trail."

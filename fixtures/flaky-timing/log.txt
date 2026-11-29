@@ -1,0 +1,16 @@
+##[group]Run python -m pytest -q
+============================= test session starts ==============================
+collected 1 item
+
+tests/test_worker.py F                                                   [100%]
+
+=================================== FAILURES ===================================
+______________________________ test_job_completes ______________________________
+tests/test_worker.py:8: in test_job_completes
+    assert wait_for(done.is_set), "job did not finish in time"
+E   AssertionError: job did not finish in time
+E   assert False
+=========================== short test summary info ============================
+FAILED tests/test_worker.py::test_job_completes - AssertionError: job did not finish in time
+1 failed in 0.09s
+##[error]Process completed with exit code 1.
